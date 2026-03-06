@@ -1,0 +1,64 @@
+.publications-section {
+  background: linear-gradient(to bottom, var(--bg-primary), var(--bg-secondary), var(--bg-primary));
+}
+
+.pub-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+.pub-card {
+  text-decoration: none;
+  display: block;
+  cursor: pointer;
+}
+
+.pub-card-inner {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+}
+
+.pub-icon {
+  width: 40px;
+  height: 40px;
+  background: rgba(212, 160, 23, 0.1);
+  border: 1px solid rgba(212, 160, 23, 0.2);
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--gold);
+}
+
+.pub-ext-icon {
+  color: var(--text-muted);
+  transition: color 0.2s;
+}
+
+.pub-card:hover .pub-ext-icon {
+  color: var(--gold);
+}
+
+.pub-title {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  line-height: 1.4;
+  margin-bottom: 0.5rem;
+}
+
+.pub-outlet {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+@media (max-width: 900px) {
+  .pub-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 600px) {
+  .pub-grid { grid-template-columns: 1fr; }
+}
